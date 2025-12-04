@@ -1,4 +1,22 @@
-salon-booking-lite-gustavotech/
+nextjs-mpesa-gustavotech/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   │   ├── api/
+│   │   │   └── mpesa.js
+│   │   └── index.js
+│   ├── styles/
+│   └── utils/
+│
+├── public/
+│   └── assets/
+│
+├── README.md
+├── LICENSE.md
+├── .env.example
+├── package.json
+└── mpesa-setup-guide.pdfsalon-booking-lite-gustavotech/
 │
 ├── src/
 │   ├── components/
