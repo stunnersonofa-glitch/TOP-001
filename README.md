@@ -1,4 +1,21 @@
-barber-website-gustavotech/
+salon-booking-lite-gustavotech/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   │   ├── index.js
+│   │   ├── services.js
+│   │   ├── book.js
+│   │   └── admin.js
+│   ├── data/
+│   └── styles/
+│
+├── public/
+│   └── assets/
+│
+├── README.md
+├── LICENSE.md
+└── setup.pdfbarber-website-gustavotech/
 │
 ├── src/
 │   ├── components/
