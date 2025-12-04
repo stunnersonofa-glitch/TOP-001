@@ -1,4 +1,21 @@
-import React from "react";
+barber-website-gustavotech/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   │   ├── index.js
+│   │   ├── gallery.js
+│   │   └── book.js
+│   ├── data/
+│   └── styles/
+│
+├── public/
+│   ├── barber.jpg
+│   └── logo.png
+│
+├── README.md
+├── LICENSE.md
+└── customisation-guide.pdfimport React from "react";
 
 // GlobalHubDashboard.jsx
 // Single-file React component preview for Global Hub 2.0 UI
